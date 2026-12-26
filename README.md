@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E75B6,100:19FFD6&height=210&section=header&text=Rohit%20Raj%20Tiwari&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20Java%20%26%20Spring%20%7C%20AI%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="Rohit Raj Tiwari, Full Stack Developer" />
+<img src="./assets/banner.svg" width="100%" alt="Rohit Raj Tiwari, Full Stack Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=19FFD6&center=true&vCenter=true&width=700&lines=A+passionate+Software+Developer+from+India;Building+scalable+backends+and+full+stack+apps;Exploring+LLMs+and+Spring+AI;Always+learning%2C+teaching+and+creating" alt="Typing introduction" />
 
@@ -76,7 +76,5 @@ I’m a **Full Stack Developer** who builds scalable frontend and backend system
 <div align="center">
 
 ### 🤝 Let’s build something together
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:19FFD6,50:0E75B6,100:0D1117&height=110&section=footer" width="100%" alt="" />
 
 </div>
